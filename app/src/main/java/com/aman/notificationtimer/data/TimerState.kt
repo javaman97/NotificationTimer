@@ -1,4 +1,4 @@
-package com.aman.notificationtimer
+package com.aman.notificationtimer.data
 
 data class TimerState(
     val endTimeMills:Long = 0L,
